@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dragon Snack</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+
+<img src="logo.png" alt="Dragon Snack">
+
+</div>
+
+<div class="empresa">
+
+<h1>🐉 Dragon Snack</h1>
+
+<p>Os melhores lanches da cidade</p>
+
+</div>
+
+</header>
+
+<section class="banner">
+
+<h2>🍔 Faça seu pedido</h2>
+
+<p>Peça agora pelo WhatsApp</p>
+
+</section>
+
+<main>
+
+<section>
+
+<h2>🍔 Lanches</h2>
+
+<div id="lanches" class="listaProdutos"></div>
+
+</section>
+
+<section>
+
+<h2>🍟 Batatas</h2>
+
+<div id="batatas" class="listaProdutos"></div>
+
+</section>
+
+<section>
+
+<h2>🥤 Bebidas</h2>
+
+<div id="bebidas" class="listaProdutos"></div>
+
+</section>
+
+</main>
+
+<footer>
+
+<button id="btnCarrinho">
+
+🛒 Carrinho
+(<span id="contador">0</span>)
+
+</button>
+
+</footer>
+
+<div id="modal" class="modal">
+
+<div class="modalConteudo">
+
+<h2>Meu Pedido</h2>
+
+<div id="listaCarrinho"></div>
+
+<h3 id="totalPedido">
+
+Total: R$ 0,00
+
+</h3>
+
+<input
+type="text"
+id="nome"
+placeholder="Seu nome">
+
+<input
+type="text"
+id="telefone"
+placeholder="WhatsApp">
+
+<input
+type="text"
+id="endereco"
+placeholder="Endereço">
+
+<input
+type="text"
+id="bairro"
+placeholder="Bairro">
+
+<select id="pagamento">
+
+<option>Dinheiro</option>
+
+<option>Pix</option>
+
+<option>Cartão</option>
+
+</select>
+
+<textarea
+id="observacao"
+placeholder="Observações"></textarea>
+
+<button id="enviarPedido">
+
+Enviar Pedido
+
+</button>
+
+<button id="fecharModal">
+
+Fechar
+
+</button>
+
+</div>
+
+</div>
+<script src="produtos.js"></script>
+<script src="carrinho.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
